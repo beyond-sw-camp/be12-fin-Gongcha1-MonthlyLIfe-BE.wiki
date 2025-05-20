@@ -91,6 +91,7 @@ Docker 이미지를 빌드하는 이유 : Frontend는 배포 과정에서 /dist 
 📘 ELK 환경 구성 (with MariaDB & Longhorn)
 
 🔹 개요
+
 이 시스템은 MariaDB의 데이터를 Logstash를 통해 수집하여 Elasticsearch 클러스터에 저장하고, Kibana를 통해 시각화하는 End-to-End 데이터 파이프라인 아키텍처입니다.
 Elasticsearch 클러스터는 Kubernetes 위에 ECK(Elastic Cloud on K8s)로 구성되며, Longhorn이 Persistent Volume을 제공합니다.
 
