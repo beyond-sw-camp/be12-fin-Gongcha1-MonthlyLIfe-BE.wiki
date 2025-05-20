@@ -88,7 +88,7 @@ Docker 이미지를 빌드하는 이유 : Frontend는 배포 과정에서 /dist 
 
 
 ## ElasticSearch 환경 구성
-📘 ELK 환경 구성 (with MariaDB & Longhorn)
+#### 📘 ELK 환경 구성 (with MariaDB & Longhorn)
 
 🔹 개요
 
@@ -96,11 +96,11 @@ Docker 이미지를 빌드하는 이유 : Frontend는 배포 과정에서 /dist 
 Elasticsearch 클러스터는 Kubernetes 위에 ECK(Elastic Cloud on K8s)로 구성되며, Longhorn이 Persistent Volume을 제공합니다.
 
 
-🧩 전체 구성도
+#### 🧩 전체 구성도
 ![image](https://github.com/user-attachments/assets/1b15f965-bce1-46d5-ad04-ce9e96fb2dcc)
 
 
-레포지토리 등록 후 ECK 설치
+#### 레포지토리 등록 후 ECK 설치
 ```
 helm repo add elastic https://helm.elastic.co
 helm repo update
