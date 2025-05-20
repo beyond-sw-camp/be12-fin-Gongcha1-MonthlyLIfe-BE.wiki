@@ -95,10 +95,26 @@ Docker 이미지를 빌드하는 이유 : Frontend는 배포 과정에서 /dist 
 
 문제 제기 : ElasticSearch를 추가하면서 각 노드별 4G의 메모리와 5G의 Longhorn을 차지하여 노드에 부담이 가서 종료되는 상황이 발생, 이를 간편하게 확인하고 알림을 보낼 수 있도록 모니터링 환경을 구성
 
-### Prometheus 설치 방법
+### Prometheus & Grafana설치 방법
 
 Helm Repo를 이용한 설치
 
-```
+[설치 파일](https://github.com/beyond-sw-camp/be12-fin-Gongcha1-MonthlyLIfe-BE/blob/develop/devops/kubernetes/monitoring/monitoring_helm.sh)
 
+
+### Grafana Dashboard
+
+[대시보드 Json File](https://github.com/beyond-sw-camp/be12-fin-Gongcha1-MonthlyLIfe-BE/blob/develop/devops/kubernetes/monitoring/grafana_dashborad.json)
+
+### Grafana Alert
+
+
+Backend 파드가 모두 죽어있으면 Discord Alert 발송
+```
+sum(
+  kube_deployment_status_replicas_available{
+    namespace="ml",
+    deployment=~"backend-(blue|green)"
+  }
+)
 ```
